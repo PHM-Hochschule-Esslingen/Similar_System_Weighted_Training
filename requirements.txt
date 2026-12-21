@@ -1,0 +1,13 @@
+# Python 3.10; versions used for the results in the paper
+tensorflow==2.18.0
+keras==3.10.0
+numpy==1.26.4
+scikit-learn==1.7.0
+hyperopt==0.2.7
+pandas==2.0.3
+scipy==1.10.1
+matplotlib==3.7.1
+seaborn==0.13.2
+psutil==5.9.5
+# only for matToPy.py with MATLAB v7.3 files
+mat73==0.65
