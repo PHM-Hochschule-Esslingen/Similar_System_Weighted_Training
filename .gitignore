@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Run outputs (created by the scripts)
+weighted_training/Results/
+similarity_assessment/Results/
+*.keras
